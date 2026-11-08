@@ -1,14 +1,19 @@
+
 h=input("choisir une chaine de caractere :")
-s=0
-m=""
-for i in h :
-    if i==i :
-        s=s+1
-    m=m+i+str(s)
-print(m)
+a=""
+c=0
+p=""
 
+for a in h:
+    if a==p:
+        c=c+1
+    else:
+        if p!="":
+            a= a + p + str(c)
+        p = a
+        c = 1
 
-if int(h)==m :
-    print(f"{h} est nombre d'Armstrong ")
-else:
-    print(f"{h} n'est pas un nombre d'Armstrong ")
+a =a + p + str(c)
+
+print("Chaîne d'entrée :", h)
+print("Résultat affiché :", a)
