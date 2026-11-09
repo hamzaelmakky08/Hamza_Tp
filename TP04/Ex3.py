@@ -1,19 +1,13 @@
-
-h=input("choisir une chaine de caractere :")
-a=""
-c=0
-p=""
-
-for a in h:
-    if a==p:
-        c=c+1
-    else:
-        if p!="":
-            a= a + p + str(c)
-        p = a
-        c = 1
-
-a =a + p + str(c)
-
-print("Chaîne d'entrée :", h)
-print("Résultat affiché :", a)
+h=input("choisi une chaine de caractere :")
+r=""
+i=0
+while i<len(h):
+    nb=0
+    for c in h[i::] :
+        if h[i]==c:
+            nb=nb+1
+        else:
+            break
+    r=r+h[i]+str(nb)
+    i=i+nb
+print(r)

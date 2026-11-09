@@ -1,7 +1,6 @@
-n=int(input("choisir la valeur de n : "))
-
-print("*")
-
+n=int(input("choisir un nombre n :"))
 for i in range(1,n+1) :
-    s=str(i)+" "+i*i
-    print(s)
+    for j in range(1,n+1) :
+        c=i*j
+        print(f"{c:2d}",end="\t")
+    print()
