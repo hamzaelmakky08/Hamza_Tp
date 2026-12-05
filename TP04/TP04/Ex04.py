@@ -17,7 +17,7 @@ t=patients["P001"]["temperature"]+patients["P002"]["temperature"]+patients["P003
 tm=t/3
 # 7. Afficher les patients dont la température enregistrée est supérieure à 37.0.
 for i in range(1,4) :
-    c=patients["P00"i]["temperature"]
+    c=patients["P00i"]["temperature"]
     if c>37.0 :
         print(patients["P00i"])
 # 8. Afficher le nombre total de patients.
