@@ -8,7 +8,7 @@ print(end="\n")
 # 2. Ajouter un équipement : "Défibrillateur".
 equip.append("Défibrillateur")
 # 3. Supprimer "Scanner".
-equip.pop("Scanner")
+equip.remove("Scanner")
 # 4. Vérifier si "ECG" existe dans la liste.
 for i in range(len(equip)) :
     if equip[i]== "ECG" :
@@ -22,7 +22,7 @@ for i in range(len(equip)) :
     if s==8 :
         print(equip[i])
 # 6. Afficher le nombre total d'équipements.
-m=sum(equip)
+m=len(equip)
 print(m)
 # 7. Copier la liste dans une nouvelle variable.
 n=equip.copy()

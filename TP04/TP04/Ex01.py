@@ -25,5 +25,5 @@ print(D.keys())
 # 9. Afficher toutes les valeurs.
 print(D.values())
 # 10. Parcourir le dictionnaire avec une boucle for.
-for i in range(len(D)) :
-    print(D[i])
+for i in D :
+    print(i)
