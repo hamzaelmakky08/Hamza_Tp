@@ -9,3 +9,5 @@ minutes_restantes = minutes % 60
 
 # Affichage du résultat
 print("La durée de l'expérience est :", heures, "heures et", minutes_restantes, "minutes.")
+
+

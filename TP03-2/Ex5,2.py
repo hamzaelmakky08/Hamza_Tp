@@ -12,3 +12,5 @@ elif N==0 :
     print("0")
 else:
     print("ERREUR !!")
+
+    

@@ -5,3 +5,4 @@ else:
     print(f"{n} n'appartient pas a l'intervalle [0,20]")
 
 
+

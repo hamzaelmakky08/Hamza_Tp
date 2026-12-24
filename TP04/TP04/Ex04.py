@@ -10,3 +10,4 @@ for i in range(1,4):
     x="P00"+str(i)
     if patients[x]["temperature"]>37.0:
         print(x)
+

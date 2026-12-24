@@ -17,3 +17,5 @@ if 0<=n<=6 :
 
 else :
     print("ERREUER !!")
+
+    

@@ -10,3 +10,4 @@ if gB == gA:
 else:
     print (" le groupe A ne possède pas  toutes les compétences du groupe B")
 
+

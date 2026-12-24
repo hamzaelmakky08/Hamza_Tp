@@ -12,3 +12,4 @@ elif n<0 :
     print("ERREUR !!")
 else:
     print("0")
+    

@@ -17,3 +17,4 @@ if total > 0:
     print("Le pourcentage de GC est :", GC, "%")
 else:
     print("Erreur : le nombre total de bases doit être supérieur à zéro.")
+

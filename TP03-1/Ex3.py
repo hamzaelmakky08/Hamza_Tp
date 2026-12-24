@@ -4,3 +4,4 @@ for i in h :
     s=s+1
 print(f"le nombre de chiffre de {h} est : {s}")
 
+

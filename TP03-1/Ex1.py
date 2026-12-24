@@ -6,3 +6,4 @@ if N>0 :
     print("N=",s)
 else:
     print("ERREUR !!")
+

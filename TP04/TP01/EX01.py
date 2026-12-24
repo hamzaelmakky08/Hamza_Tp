@@ -36,3 +36,4 @@ print(min(t))
 for i in range(len(t)) :
     if t[i]> 37.5 :
         print(t[i])
+        

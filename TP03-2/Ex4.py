@@ -21,3 +21,5 @@ if r == sh:
     print(f"{sh} est présente à l'intérieur de la chaîne {h}")
 else:
     print(f"{sh} n'est pas présente à l'intérieur de la chaîne {h}")
+
+    

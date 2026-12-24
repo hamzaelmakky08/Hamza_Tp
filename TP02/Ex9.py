@@ -5,3 +5,4 @@ elif "a" <= h <= "z" :
     print(f"{h} est un lettre miniscule ")
 else:
     print("Autre caractere ")
+

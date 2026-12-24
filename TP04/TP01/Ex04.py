@@ -15,3 +15,4 @@ for i in range(len(patient_C)) :
         print(patient_C[i])
 # 6. Créer une nouvelle liste contenant les mesures des deux patients triés par ordre croissant.
 l=patient_C.sort()
+

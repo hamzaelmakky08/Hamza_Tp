@@ -27,3 +27,4 @@ print(D.values())
 # 10. Parcourir le dictionnaire avec une boucle for.
 for i in D :
     print(i)
+    

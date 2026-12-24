@@ -19,3 +19,5 @@ elif m1<m2:
     print("appareil 2 possède la moyenne la plus élevée ")
 elif m2<m1:
    print("appareil 1 possède la moyenne la plus élevée ") 
+
+   

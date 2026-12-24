@@ -5,3 +5,4 @@ if a==b :
 else :
     print("la quadrilataire est rectangle ")
 
+

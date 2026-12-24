@@ -6,3 +6,4 @@ pf=prixtotal-mr
 print(f"le prix totale avant la reduction est : {prixtotal}")
 print(f"le montant de la reduction est : {mr}")
 print(f"le prix final a payer est :{pf}")
+

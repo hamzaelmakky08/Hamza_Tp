@@ -7,3 +7,5 @@ if s==m :
     print(f"{h} est un palindrome")
 else :
     print(f"{h} n'est pas un palindrome")
+
+    

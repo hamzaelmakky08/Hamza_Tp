@@ -22,4 +22,3 @@ else :
         x2=(-b+(D)**(1/2)/(2*a))
         print(f"les solution de l'equation sont : {x1} et {x2}")
 
-

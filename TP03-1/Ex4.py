@@ -10,3 +10,5 @@ if n>0:
         print(f"{n} n'est pas un nombre parfait ")
 else :
     print("ERREUR!!!")
+
+    

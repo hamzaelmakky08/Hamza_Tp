@@ -11,3 +11,4 @@ while i<len(h):
     r=r+h[i]+str(nb)
     i=i+nb
 print(r)
+

@@ -6,3 +6,4 @@ else:
     print("A n'est pas divisible par B")
 
 
+

@@ -23,6 +23,7 @@ print(c)
 
 m=f.count(80)
 print(m)
+
 # 6. Rechercher si la fréquence 90 existe dans la liste.
 for i in range(len(f)) :
     if f[i]==90 :

@@ -17,3 +17,4 @@ else:
 # 5. Identifier les identifiants apparaissant plusieurs fois.
 for i in S :
     print(i)
+

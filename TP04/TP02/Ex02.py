@@ -8,3 +8,4 @@ a,b=b,a
 nouveau = (id_ecg,freq,res)
 print(nouveau)
 print(nouveau +("2026-11-26",))
+

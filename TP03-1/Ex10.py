@@ -9,3 +9,5 @@ if n==s :
     print(f"{n} est un nombre fort ")
 else:
     print(f"{n} n'est pas un nombre fort ")
+
+

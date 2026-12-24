@@ -16,3 +16,4 @@ print(nouveau_rapport)
 
 lignes = rapport.splitlines()
 print(lignes)
+

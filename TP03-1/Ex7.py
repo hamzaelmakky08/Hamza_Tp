@@ -3,3 +3,4 @@ s=""
 for i in h :
     s=s+(i.upper())
 print(s)
+

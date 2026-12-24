@@ -10,3 +10,4 @@ masse = (A * 313) + (T * 304) + (G * 329) + (C * 289)
 
 # Affichage du résultat
 print("La masse molaire totale de la séquence d'ADN est :", masse, "g/mol")
+
